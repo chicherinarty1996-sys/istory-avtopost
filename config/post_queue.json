@@ -2,7 +2,7 @@
   {
     "id": "08-30-1a-01",
     "title": "Пост 1A, экспедиция Франклина (анонс)",
-    "scheduled_at": "2026-12-08T08:30:00+03:00",
+    "scheduled_at": "2026-12-07T10:00:00+03:00",
     "photos": [
       "assets\\images\\franklin\\01_franklin.jpg",
       "assets\\images\\franklin\\02_ships.jpg"
@@ -15,7 +15,7 @@
   {
     "id": "11-30-1b-02",
     "title": "Пост 1B, экспедиция Франклина (подробный)",
-    "scheduled_at": "2026-12-08T11:30:00+03:00",
+    "scheduled_at": "2026-12-07T12:30:00+03:00",
     "photos": [],
     "caption": "",
     "text_parts": [
@@ -25,7 +25,7 @@
   {
     "id": "13-30-2a-03",
     "title": "Пост 2A, Тунгусский метеорит (анонс)",
-    "scheduled_at": "2026-12-08T13:30:00+03:00",
+    "scheduled_at": "2026-12-07T14:30:00+03:00",
     "photos": [
       "assets\\images\\tunguska\\01_fallen_trees.jpg",
       "assets\\images\\tunguska\\02_newspaper_1908.jpg"
@@ -38,7 +38,7 @@
   {
     "id": "16-30-2b-04",
     "title": "Пост 2B, Тунгусский метеорит (подробный)",
-    "scheduled_at": "2026-12-08T16:30:00+03:00",
+    "scheduled_at": "2026-12-07T16:30:00+03:00",
     "photos": [],
     "caption": "",
     "text_parts": [
@@ -48,7 +48,7 @@
   {
     "id": "19-30-3a-1953-05",
     "title": "Пост 3A, Эверест 1953 (анонс)",
-    "scheduled_at": "2026-12-08T19:30:00+03:00",
+    "scheduled_at": "2026-12-07T19:00:00+03:00",
     "photos": [
       "assets\\images\\everest1953\\01_hillary_tenzing.jpg",
       "assets\\images\\everest1953\\07_everest_1921.jpg"
@@ -61,7 +61,7 @@
   {
     "id": "21-45-3b-1953-06",
     "title": "Пост 3B, Эверест 1953 (подробный)",
-    "scheduled_at": "2026-12-08T21:45:00+03:00",
+    "scheduled_at": "2026-12-07T21:30:00+03:00",
     "photos": [],
     "caption": "",
     "text_parts": [

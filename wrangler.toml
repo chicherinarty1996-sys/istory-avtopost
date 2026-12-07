@@ -1,0 +1,11 @@
+name = "istory-bot-manager"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+REPO_RAW_BASE = "https://raw.githubusercontent.com/USERNAME/REPOSITORY/main"
+
+# Секреты ставим командой (без вывода в файл):
+#   wrangler secret put BOT_TOKEN
+#   wrangler secret put CHAT_ID
+# CHAT_ID — числовой ID канала, например -1005883260504
